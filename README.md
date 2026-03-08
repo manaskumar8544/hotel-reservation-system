@@ -1,97 +1,60 @@
-# Hotel Reservation Application
+# 🏨 Hotel Reservation Application
+
+![Java](https://img.shields.io/badge/Java-17-orange)
+![OOP](https://img.shields.io/badge/OOP-Concepts-blue)
+![CLI](https://img.shields.io/badge/Application-CLI-green)
+![Status](https://img.shields.io/badge/Project-Completed-brightgreen)
 
 A **Java-based Command Line Hotel Reservation System** that allows customers to create accounts, search available rooms, and make reservations.
-The application also provides **admin functionality** to manage rooms, customers, and reservations.
 
-This project demonstrates **Object-Oriented Programming (OOP)**, **Layered Architecture**, and the **Java Collections Framework**.
+This project was developed as part of the **Accenture Developer Training Program**.
+
+The application demonstrates **Object-Oriented Programming (OOP)**, **Layered Architecture**, and the **Java Collections Framework**.
 
 ---
 
 # 🚀 Features
 
-## Customer Features
+## 👤 Customer Features
 
 * Create a new account
 * Search for available rooms
 * Book a room
 * View personal reservations
 
-## Admin Features
+---
+
+## 👨‍💼 Admin Features
 
 * View all customers
 * View all rooms
 * View all reservations
-* Add new rooms to the system
+* Add rooms to the system
 
 ---
 
-# 🏗️ Project Architecture
+# 🏗️ System Architecture
 
-The application follows a **layered architecture** used in enterprise software.
+This project follows a **Layered Architecture**, commonly used in enterprise applications.
 
 ```
+User (CLI)
+     │
+     ▼
 UI Layer
-   ↓
+(MainMenu, AdminMenu)
+     │
+     ▼
 API Layer
-   ↓
+(HotelResource, AdminResource)
+     │
+     ▼
 Service Layer
-   ↓
+(CustomerService, ReservationService)
+     │
+     ▼
 Model Layer
-```
-
-### UI Layer
-
-Handles user interaction via the command line.
-
-Classes:
-
-```
-Main.java
-MainMenu.java
-AdminMenu.java
-```
-
----
-
-### API Layer
-
-Acts as a bridge between the UI and the Service layer.
-
-Classes:
-
-```
-HotelResource.java
-AdminResource.java
-```
-
----
-
-### Service Layer
-
-Contains business logic and manages application data.
-
-Classes:
-
-```
-CustomerService.java
-ReservationService.java
-```
-
----
-
-### Model Layer
-
-Contains the core domain objects.
-
-Classes:
-
-```
-Customer.java
-IRoom.java
-Room.java
-FreeRoom.java
-Reservation.java
-RoomType.java
+(Customer, Room, Reservation)
 ```
 
 ---
@@ -99,7 +62,7 @@ RoomType.java
 # 📂 Project Structure
 
 ```
-hotel-reservation
+hotel-reservation-system
 │
 ├── src
 │   ├── api
@@ -132,13 +95,13 @@ hotel-reservation
 
 * Java
 * IntelliJ IDEA
-* Java Collections (Map, List)
+* Java Collections Framework
 * Object-Oriented Programming
 * Command Line Interface (CLI)
 
 ---
 
-# ▶️ How to Run the Project
+# ▶️ How to Run the Application
 
 1. Open the project in **IntelliJ IDEA**
 
@@ -154,8 +117,6 @@ src/ui/Main.java
 
 # 🖥️ Application Menu
 
-When the program starts, the following menu appears:
-
 ```
 Main Menu
 
@@ -168,23 +129,18 @@ Main Menu
 
 ---
 
-# 📋 Example Usage
+# 📋 Example Flow
 
-### Step 1 – Create Account
+### Step 1 — Create Account
 
 ```
 3
-Enter Email:
-user@gmail.com
-
-Enter First Name:
-John
-
-Enter Last Name:
-Doe
+Enter Email: user@gmail.com
+Enter First Name: John
+Enter Last Name: Doe
 ```
 
-Output
+Output:
 
 ```
 Account created successfully
@@ -192,14 +148,14 @@ Account created successfully
 
 ---
 
-### Step 2 – Add Room (Admin)
+### Step 2 — Add Room (Admin)
 
 ```
-4  → Admin Menu
-4  → Add Room
+4 → Admin Menu
+4 → Add Room
 ```
 
-Example input:
+Example:
 
 ```
 Room Number: 101
@@ -209,7 +165,7 @@ Room Type: SINGLE
 
 ---
 
-### Step 3 – Search Room
+### Step 3 — Book Room
 
 ```
 1 → Find and reserve a room
@@ -222,59 +178,41 @@ Enter check-in date: 2026-12-23
 Enter check-out date: 2026-12-25
 ```
 
-Available rooms will be displayed.
+Available rooms will be displayed and can be reserved.
 
 ---
 
-### Step 4 – Book Room
-
-Select room number and provide email.
-
-```
-Reservation successful!
-```
-
----
-
-# 🔑 Key Concepts Demonstrated
-
-This project demonstrates the following programming concepts:
+# 🧠 Key Concepts Demonstrated
 
 * Object-Oriented Programming
 * Encapsulation
 * Interfaces
 * Inheritance
 * Polymorphism
-* Singleton Design Pattern
+* Singleton Pattern
 * Collections Framework
 * Exception Handling
 * Layered Architecture
-* CLI Application Design
 
 ---
 
-# 🧠 System Flow
+# 🎯 Project Type
 
-```
-User
- ↓
-Main Menu
- ↓
-HotelResource (API)
- ↓
-ReservationService / CustomerService
- ↓
-Model Objects
-```
+**Accenture Developer Training Project**
+
+This project was created during the **Accenture Developer Training Program** to demonstrate Java programming, software design principles, and application architecture.
 
 ---
 
 # 👨‍💻 Author
 
-Manas
+**Manas**
+
+GitHub
+https://github.com/manaskumar8544
 
 ---
 
 # 📜 License
 
-This project is created for **educational purposes**.
+This project is for **educational purposes**.
